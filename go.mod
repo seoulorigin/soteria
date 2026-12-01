@@ -20,7 +20,7 @@ require (
 	github.com/minio/minio-go/v7 v7.4.1
 	github.com/moby/moby/api v1.56.1
 	github.com/moby/moby/client v0.6.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/nicholas-fedor/shoutrrr v0.22.1
 	github.com/offen/envconfig v1.5.0
 	github.com/otiai10/copy v1.14.1
