@@ -11,7 +11,7 @@ require (
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/cosiner/argv v0.1.0
 	github.com/docker/cli v29.9.2+incompatible
-	github.com/dropbox/dropbox-sdk-go-unofficial/v6 v6.0.5
+	github.com/dropbox/dropbox-sdk-go-unofficial/v6 v6.6.4
 	github.com/gofrs/flock v0.13.1
 	github.com/joho/godotenv v1.5.1
 	github.com/klauspost/compress v1.20.3
@@ -28,7 +28,7 @@ require (
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/studio-b12/gowebdav v0.13.0
 	golang.org/x/crypto v0.58.0
-	golang.org/x/oauth2 v0.37.0
+	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.24.0
 	google.golang.org/api v0.310.0
 	mvdan.cc/sh/v3 v3.14.1
